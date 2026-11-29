@@ -5,13 +5,13 @@
 
 ## 1. Conjuntos ordenados
 
-Cada conjunto parte de las 11 rutas reales de `rutas.json`, repetidas con id único (LOJA-01-000001, ...), y se ordena con el MergeSort del proyecto (sin `.sort()`). Se verifica que el orden sea estricto (sin empates) y que `n` coincida. No se guardan los 500.000 registros en disco: se regeneran con la semilla y la huella (SHA-1 de los ids, 12 caracteres) confirma que son idénticos.
+Cada conjunto parte de las 22 rutas reales de `rutas.json`, repetidas con id único (LOJA-01-000001, ...), y se ordena con el MergeSort del proyecto (sin `.sort()`). Se verifica que el orden sea estricto (sin empates) y que `n` coincida. No se guardan los 500.000 registros en disco: se regeneran con la semilla y la huella (SHA-1 de los ids, 12 caracteres) confirma que son idénticos.
 
 | n | Huella | Primer id | Último id | ⌊log2 n⌋+1 |
 | --- | --- | --- | --- | --- |
-| 1.000 | b319c75fc1f8 | LOJA-10 | LOJA-02-000090 | 10 |
-| 50.000 | a05927b8ee6c | LOJA-10 | LOJA-02-004545 | 16 |
-| 500.000 | 6be6d956f940 | LOJA-10 | LOJA-02-045454 | 19 |
+| 1.000 | 761570e64972 | CATAMAYO-02 | LOJA-02-000045 | 10 |
+| 50.000 | d9b08d3ebb5b | CATAMAYO-02 | LOJA-02-002272 | 16 |
+| 500.000 | 601d25d02adb | CATAMAYO-02 | LOJA-02-022727 | 19 |
 
 ## 2. Búsquedas exitosas y fallidas
 

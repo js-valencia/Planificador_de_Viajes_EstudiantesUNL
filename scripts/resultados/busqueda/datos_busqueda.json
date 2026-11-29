@@ -28,17 +28,17 @@
  "conjuntos": [
   {
    "n": 1000,
-   "huella": "b319c75fc1f8",
-   "primerId": "LOJA-10",
-   "ultimoId": "LOJA-02-000090",
+   "huella": "761570e64972",
+   "primerId": "CATAMAYO-02",
+   "ultimoId": "LOJA-02-000045",
    "techoLog2": 10,
-   "msGeneracionYOrden": 7,
+   "msGeneracionYOrden": 8,
    "claves": [
     {
      "tipo": "exitosa",
      "etiqueta": "primera",
      "indice": 0,
-     "id": "LOJA-10",
+     "id": "CATAMAYO-02",
      "compSecuencial": 1,
      "compBinaria": 9
     },
@@ -46,7 +46,7 @@
      "tipo": "exitosa",
      "etiqueta": "mitad",
      "indice": 500,
-     "id": "LOJA-05-000046",
+     "id": "LOJA-10-000005",
      "compSecuencial": 501,
      "compBinaria": 9
     },
@@ -54,7 +54,7 @@
      "tipo": "exitosa",
      "etiqueta": "ultima",
      "indice": 999,
-     "id": "LOJA-02-000090",
+     "id": "LOJA-02-000045",
      "compSecuencial": 1000,
      "compBinaria": 10
     },
@@ -62,7 +62,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-1",
      "indice": 406,
-     "id": "LOJA-09-000043",
+     "id": "CATAMAYO-05-000001",
      "compSecuencial": 407,
      "compBinaria": 9
     },
@@ -70,7 +70,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-2",
      "indice": 977,
-     "id": "LOJA-02-000068",
+     "id": "LOJA-02-000023",
      "compSecuencial": 978,
      "compBinaria": 10
     },
@@ -78,7 +78,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-3",
      "indice": 907,
-     "id": "LOJA-06-000089",
+     "id": "LOJA-01-000045",
      "compSecuencial": 908,
      "compBinaria": 9
     },
@@ -86,7 +86,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-4",
      "indice": 891,
-     "id": "LOJA-06-000073",
+     "id": "LOJA-01-000029",
      "compSecuencial": 892,
      "compBinaria": 9
     },
@@ -94,7 +94,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-5",
      "indice": 794,
-     "id": "LOJA-01-000067",
+     "id": "LOJA-04-000024",
      "compSecuencial": 795,
      "compBinaria": 10
     },
@@ -102,7 +102,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-6",
      "indice": 779,
-     "id": "LOJA-01-000052",
+     "id": "LOJA-04-000009",
      "compSecuencial": 780,
      "compBinaria": 10
     },
@@ -110,7 +110,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-7",
      "indice": 777,
-     "id": "LOJA-01-000050",
+     "id": "LOJA-04-000007",
      "compSecuencial": 778,
      "compBinaria": 10
     },
@@ -118,7 +118,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-8",
      "indice": 226,
-     "id": "LOJA-07-000045",
+     "id": "CATAMAYO-08-000001",
      "compSecuencial": 227,
      "compBinaria": 10
     },
@@ -126,7 +126,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-9",
      "indice": 851,
-     "id": "LOJA-06-000033",
+     "id": "LOJA-03-000035",
      "compSecuencial": 852,
      "compBinaria": 10
     },
@@ -134,7 +134,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-10",
      "indice": 486,
-     "id": "LOJA-05-000032",
+     "id": "CATAMAYO-06A-000036",
      "compSecuencial": 487,
      "compBinaria": 10
     },
@@ -142,7 +142,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-11",
      "indice": 947,
-     "id": "LOJA-02-000038",
+     "id": "LOJA-06-000039",
      "compSecuencial": 948,
      "compBinaria": 10
     },
@@ -150,7 +150,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-12",
      "indice": 232,
-     "id": "LOJA-07-000051",
+     "id": "CATAMAYO-08-000007",
      "compSecuencial": 233,
      "compBinaria": 10
     },
@@ -158,7 +158,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-13",
      "indice": 242,
-     "id": "LOJA-07-000061",
+     "id": "CATAMAYO-08-000017",
      "compSecuencial": 243,
      "compBinaria": 10
     },
@@ -166,7 +166,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-14",
      "indice": 117,
-     "id": "LOJA-11-000026",
+     "id": "CATAMAYO-10-000027",
      "compSecuencial": 118,
      "compBinaria": 10
     },
@@ -174,7 +174,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-15",
      "indice": 258,
-     "id": "LOJA-07-000077",
+     "id": "CATAMAYO-08-000033",
      "compSecuencial": 259,
      "compBinaria": 9
     },
@@ -182,7 +182,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-16",
      "indice": 501,
-     "id": "LOJA-05-000047",
+     "id": "LOJA-10-000006",
      "compSecuencial": 502,
      "compBinaria": 10
     },
@@ -190,7 +190,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-17",
      "indice": 425,
-     "id": "LOJA-09-000062",
+     "id": "CATAMAYO-05-000020",
      "compSecuencial": 426,
      "compBinaria": 10
     },
@@ -198,7 +198,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-18",
      "indice": 533,
-     "id": "LOJA-05-000079",
+     "id": "LOJA-10-000038",
      "compSecuencial": 534,
      "compBinaria": 8
     },
@@ -206,7 +206,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-19",
      "indice": 471,
-     "id": "LOJA-05-000017",
+     "id": "CATAMAYO-06A-000021",
      "compSecuencial": 472,
      "compBinaria": 8
     },
@@ -214,7 +214,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-20",
      "indice": 818,
-     "id": "LOJA-06",
+     "id": "LOJA-03-000002",
      "compSecuencial": 819,
      "compBinaria": 7
     },
@@ -230,7 +230,7 @@
      "tipo": "fallida",
      "etiqueta": "intermedia",
      "indice": -1,
-     "id": "LOJA-05-000046-x",
+     "id": "LOJA-10-000005-x",
      "compSecuencial": 1000,
      "compBinaria": 10
     },
@@ -246,17 +246,17 @@
   },
   {
    "n": 50000,
-   "huella": "a05927b8ee6c",
-   "primerId": "LOJA-10",
-   "ultimoId": "LOJA-02-004545",
+   "huella": "d9b08d3ebb5b",
+   "primerId": "CATAMAYO-02",
+   "ultimoId": "LOJA-02-002272",
    "techoLog2": 16,
-   "msGeneracionYOrden": 136,
+   "msGeneracionYOrden": 285,
    "claves": [
     {
      "tipo": "exitosa",
      "etiqueta": "primera",
      "indice": 0,
-     "id": "LOJA-10",
+     "id": "CATAMAYO-02",
      "compSecuencial": 1,
      "compBinaria": 15
     },
@@ -264,7 +264,7 @@
      "tipo": "exitosa",
      "etiqueta": "mitad",
      "indice": 25000,
-     "id": "LOJA-05-002275",
+     "id": "LOJA-10-000003",
      "compSecuencial": 25001,
      "compBinaria": 15
     },
@@ -272,7 +272,7 @@
      "tipo": "exitosa",
      "etiqueta": "ultima",
      "indice": 49999,
-     "id": "LOJA-02-004545",
+     "id": "LOJA-02-002272",
      "compSecuencial": 50000,
      "compBinaria": 16
     },
@@ -280,7 +280,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-1",
      "indice": 35645,
-     "id": "LOJA-03-003828",
+     "id": "LOJA-09-001556",
      "compSecuencial": 35646,
      "compBinaria": 14
     },
@@ -288,7 +288,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-2",
      "indice": 35337,
-     "id": "LOJA-03-003520",
+     "id": "LOJA-09-001248",
      "compSecuencial": 35338,
      "compBinaria": 12
     },
@@ -296,7 +296,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-3",
      "indice": 7471,
-     "id": "LOJA-11-002926",
+     "id": "CATAMAYO-01-000653",
      "compSecuencial": 7472,
      "compBinaria": 14
     },
@@ -304,7 +304,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-4",
      "indice": 31672,
-     "id": "LOJA-04-004401",
+     "id": "LOJA-07-002129",
      "compSecuencial": 31673,
      "compBinaria": 14
     },
@@ -312,7 +312,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-5",
      "indice": 31024,
-     "id": "LOJA-04-003753",
+     "id": "LOJA-07-001481",
      "compSecuencial": 31025,
      "compBinaria": 16
     },
@@ -320,7 +320,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-6",
      "indice": 26555,
-     "id": "LOJA-05-003830",
+     "id": "LOJA-10-001558",
      "compSecuencial": 26556,
      "compBinaria": 15
     },
@@ -328,7 +328,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-7",
      "indice": 16165,
-     "id": "LOJA-08-002530",
+     "id": "CATAMAYO-03-000258",
      "compSecuencial": 16166,
      "compBinaria": 16
     },
@@ -336,7 +336,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-8",
      "indice": 27552,
-     "id": "LOJA-04-000281",
+     "id": "LOJA-11-000282",
      "compSecuencial": 27553,
      "compBinaria": 14
     },
@@ -344,7 +344,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-9",
      "indice": 45329,
-     "id": "LOJA-06-004420",
+     "id": "LOJA-01-002148",
      "compSecuencial": 45330,
      "compBinaria": 13
     },
@@ -352,7 +352,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-10",
      "indice": 26727,
-     "id": "LOJA-05-004002",
+     "id": "LOJA-10-001730",
      "compSecuencial": 26728,
      "compBinaria": 16
     },
@@ -360,7 +360,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-11",
      "indice": 21841,
-     "id": "LOJA-09-003661",
+     "id": "CATAMAYO-05-001389",
      "compSecuencial": 21842,
      "compBinaria": 15
     },
@@ -368,7 +368,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-12",
      "indice": 47411,
-     "id": "LOJA-02-001957",
+     "id": "LOJA-06-001957",
      "compSecuencial": 47412,
      "compBinaria": 15
     },
@@ -376,7 +376,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-13",
      "indice": 49652,
-     "id": "LOJA-02-004198",
+     "id": "LOJA-02-001925",
      "compSecuencial": 49653,
      "compBinaria": 15
     },
@@ -384,7 +384,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-14",
      "indice": 28017,
-     "id": "LOJA-04-000746",
+     "id": "LOJA-11-000747",
      "compSecuencial": 28018,
      "compBinaria": 15
     },
@@ -392,7 +392,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-15",
      "indice": 25827,
-     "id": "LOJA-05-003102",
+     "id": "LOJA-10-000830",
      "compSecuencial": 25828,
      "compBinaria": 16
     },
@@ -400,7 +400,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-16",
      "indice": 22143,
-     "id": "LOJA-09-003963",
+     "id": "CATAMAYO-05-001691",
      "compSecuencial": 22144,
      "compBinaria": 16
     },
@@ -408,7 +408,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-17",
      "indice": 47952,
-     "id": "LOJA-02-002498",
+     "id": "LOJA-02-000225",
      "compSecuencial": 47953,
      "compBinaria": 15
     },
@@ -416,7 +416,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-18",
      "indice": 3527,
-     "id": "LOJA-10-003527",
+     "id": "CATAMAYO-04-001254",
      "compSecuencial": 3528,
      "compBinaria": 15
     },
@@ -424,7 +424,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-19",
      "indice": 23424,
-     "id": "LOJA-05-000699",
+     "id": "CATAMAYO-06A-000699",
      "compSecuencial": 23425,
      "compBinaria": 15
     },
@@ -432,7 +432,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-20",
      "indice": 38157,
-     "id": "LOJA-01-001794",
+     "id": "LOJA-05-001795",
      "compSecuencial": 38158,
      "compBinaria": 11
     },
@@ -448,7 +448,7 @@
      "tipo": "fallida",
      "etiqueta": "intermedia",
      "indice": -1,
-     "id": "LOJA-05-002275-x",
+     "id": "LOJA-10-000003-x",
      "compSecuencial": 50000,
      "compBinaria": 16
     },
@@ -464,17 +464,17 @@
   },
   {
    "n": 500000,
-   "huella": "6be6d956f940",
-   "primerId": "LOJA-10",
-   "ultimoId": "LOJA-02-045454",
+   "huella": "601d25d02adb",
+   "primerId": "CATAMAYO-02",
+   "ultimoId": "LOJA-02-022727",
    "techoLog2": 19,
-   "msGeneracionYOrden": 1624,
+   "msGeneracionYOrden": 5501,
    "claves": [
     {
      "tipo": "exitosa",
      "etiqueta": "primera",
      "indice": 0,
-     "id": "LOJA-10",
+     "id": "CATAMAYO-02",
      "compSecuencial": 1,
      "compBinaria": 18
     },
@@ -482,7 +482,7 @@
      "tipo": "exitosa",
      "etiqueta": "mitad",
      "indice": 250000,
-     "id": "LOJA-05-022730",
+     "id": "LOJA-10-000003",
      "compSecuencial": 250001,
      "compBinaria": 18
     },
@@ -490,7 +490,7 @@
      "tipo": "exitosa",
      "etiqueta": "ultima",
      "indice": 499999,
-     "id": "LOJA-02-045454",
+     "id": "LOJA-02-022727",
      "compSecuencial": 500000,
      "compBinaria": 19
     },
@@ -498,7 +498,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-1",
      "indice": 198799,
-     "id": "LOJA-09-016983",
+     "id": "CATAMAYO-09-016983",
      "compSecuencial": 198800,
      "compBinaria": 19
     },
@@ -506,7 +506,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-2",
      "indice": 65897,
-     "id": "LOJA-11-020443",
+     "id": "CATAMAYO-10-020443",
      "compSecuencial": 65898,
      "compBinaria": 19
     },
@@ -514,7 +514,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-3",
      "indice": 342663,
-     "id": "LOJA-03-024483",
+     "id": "LOJA-09-001758",
      "compSecuencial": 342664,
      "compBinaria": 19
     },
@@ -522,7 +522,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-4",
      "indice": 308578,
-     "id": "LOJA-04-035853",
+     "id": "LOJA-07-013127",
      "compSecuencial": 308579,
      "compBinaria": 18
     },
@@ -530,7 +530,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-5",
      "indice": 112211,
-     "id": "LOJA-07-021303",
+     "id": "CATAMAYO-06B-021303",
      "compSecuencial": 112212,
      "compBinaria": 14
     },
@@ -538,7 +538,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-6",
      "indice": 249097,
-     "id": "LOJA-05-021827",
+     "id": "CATAMAYO-06A-021827",
      "compSecuencial": 249098,
      "compBinaria": 19
     },
@@ -546,7 +546,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-7",
      "indice": 339776,
-     "id": "LOJA-03-021596",
+     "id": "LOJA-08-021598",
      "compSecuencial": 339777,
      "compBinaria": 17
     },
@@ -554,7 +554,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-8",
      "indice": 421697,
-     "id": "LOJA-06-012607",
+     "id": "LOJA-03-012609",
      "compSecuencial": 421698,
      "compBinaria": 16
     },
@@ -562,7 +562,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-9",
      "indice": 433085,
-     "id": "LOJA-06-023995",
+     "id": "LOJA-01-001269",
      "compSecuencial": 433086,
      "compBinaria": 18
     },
@@ -570,7 +570,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-10",
      "indice": 65370,
-     "id": "LOJA-11-019916",
+     "id": "CATAMAYO-10-019916",
      "compSecuencial": 65371,
      "compBinaria": 17
     },
@@ -578,7 +578,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-11",
      "indice": 488016,
-     "id": "LOJA-02-033471",
+     "id": "LOJA-02-010744",
      "compSecuencial": 488017,
      "compBinaria": 19
     },
@@ -586,7 +586,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-12",
      "indice": 88776,
-     "id": "LOJA-11-043322",
+     "id": "CATAMAYO-01-020595",
      "compSecuencial": 88777,
      "compBinaria": 17
     },
@@ -594,7 +594,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-13",
      "indice": 159543,
-     "id": "LOJA-08-023181",
+     "id": "CATAMAYO-03-000454",
      "compSecuencial": 159544,
      "compBinaria": 19
     },
@@ -602,7 +602,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-14",
      "indice": 281602,
-     "id": "LOJA-04-008877",
+     "id": "LOJA-11-008878",
      "compSecuencial": 281603,
      "compBinaria": 19
     },
@@ -610,7 +610,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-15",
      "indice": 361411,
-     "id": "LOJA-03-043231",
+     "id": "LOJA-09-020506",
      "compSecuencial": 361412,
      "compBinaria": 19
     },
@@ -618,7 +618,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-16",
      "indice": 217847,
-     "id": "LOJA-09-036031",
+     "id": "CATAMAYO-05-013304",
      "compSecuencial": 217848,
      "compBinaria": 19
     },
@@ -626,7 +626,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-17",
      "indice": 79034,
-     "id": "LOJA-11-033580",
+     "id": "CATAMAYO-01-010853",
      "compSecuencial": 79035,
      "compBinaria": 19
     },
@@ -634,7 +634,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-18",
      "indice": 251611,
-     "id": "LOJA-05-024341",
+     "id": "LOJA-10-001614",
      "compSecuencial": 251612,
      "compBinaria": 17
     },
@@ -642,7 +642,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-19",
      "indice": 362807,
-     "id": "LOJA-03-044627",
+     "id": "LOJA-09-021902",
      "compSecuencial": 362808,
      "compBinaria": 18
     },
@@ -650,7 +650,7 @@
      "tipo": "exitosa",
      "etiqueta": "aleatoria-20",
      "indice": 417188,
-     "id": "LOJA-06-008098",
+     "id": "LOJA-03-008100",
      "compSecuencial": 417189,
      "compBinaria": 15
     },
@@ -666,7 +666,7 @@
      "tipo": "fallida",
      "etiqueta": "intermedia",
      "indice": -1,
-     "id": "LOJA-05-022730-x",
+     "id": "LOJA-10-000003-x",
      "compSecuencial": 500000,
      "compBinaria": 19
     },

@@ -1,6 +1,6 @@
 # Benchmark búsqueda en archivos indexados (issue #18)
 
-- Node v24.21.0 | linux x64 | semilla 20261118
+- Node v24.21.0 | win32 x64 | semilla 20261118
 - 30 mediciones válidas por clave, 5 de calentamiento descartadas
 - Acceso al archivo y búsqueda se miden por separado.
 
@@ -8,9 +8,9 @@
 
 | n | Tamaño (KB) | Lectura media (ms) | Parseo JSON medio (ms) | Total medio (ms) |
 | --- | --- | --- | --- | --- |
-| 1000 | 262.2 | 1.562 | 3.280 | 4.842 |
-| 50000 | 13132.4 | 70.604 | 156.444 | 227.048 |
-| 500000 | 131325.3 | 711.444 | 1642.566 | 2354.010 |
+| 1000 | 262.2 | 0.806 | 1.588 | 2.394 |
+| 50000 | 13132.4 | 55.760 | 157.620 | 213.381 |
+| 500000 | 131325.3 | 534.938 | 1939.926 | 2474.864 |
 
 ## B. Búsqueda: comparaciones y tiempo
 
@@ -18,29 +18,29 @@
 
 | Categoría | Sec. comparaciones | Bin. comparaciones | Sec. tiempo (ms) | Bin. tiempo (ms) | Razón tiempo sec/bin |
 | --- | --- | --- | --- | --- | --- |
-| exitosa-primera | 1.0 | 9.0 | 0.000583 | 0.004191 | 0.1x |
-| exitosa-mitad | 501.0 | 9.0 | 0.110236 | 0.006189 | 17.8x |
-| exitosa-ultima | 1000.0 | 10.0 | 0.328673 | 0.006458 | 50.9x |
-| exitosa-aleatorias | 582.9 | 9.4 | 0.220433 | 0.004506 | 48.9x |
-| fallida | 1000.0 | 9.7 | 0.232611 | 0.003761 | 61.8x |
+| exitosa-primera | 1.0 | 9.0 | 0.000269 | 0.005867 | 0.0x |
+| exitosa-mitad | 501.0 | 9.0 | 0.048923 | 0.007995 | 6.1x |
+| exitosa-ultima | 1000.0 | 10.0 | 0.164688 | 0.007854 | 21.0x |
+| exitosa-aleatorias | 582.9 | 9.4 | 0.248411 | 0.007780 | 31.9x |
+| fallida | 1000.0 | 9.7 | 0.286874 | 0.004964 | 57.8x |
 
 ### n = 50000
 
 | Categoría | Sec. comparaciones | Bin. comparaciones | Sec. tiempo (ms) | Bin. tiempo (ms) | Razón tiempo sec/bin |
 | --- | --- | --- | --- | --- | --- |
-| exitosa-primera | 1.0 | 15.0 | 0.000409 | 0.005410 | 0.1x |
-| exitosa-mitad | 25001.0 | 15.0 | 7.992993 | 0.008238 | 970.3x |
-| exitosa-ultima | 50000.0 | 16.0 | 19.848029 | 0.013149 | 1509.5x |
-| exitosa-aleatorias | 29572.4 | 14.6 | 11.143989 | 0.011228 | 992.5x |
-| fallida | 50000.0 | 15.7 | 15.129077 | 0.006496 | 2328.9x |
+| exitosa-primera | 1.0 | 15.0 | 0.000490 | 0.003233 | 0.2x |
+| exitosa-mitad | 25001.0 | 15.0 | 7.276501 | 0.007707 | 944.1x |
+| exitosa-ultima | 50000.0 | 16.0 | 19.801656 | 0.008517 | 2324.9x |
+| exitosa-aleatorias | 29572.4 | 14.6 | 11.908477 | 0.008912 | 1336.2x |
+| fallida | 50000.0 | 15.7 | 8.845142 | 0.007717 | 1146.1x |
 
 ### n = 500000
 
 | Categoría | Sec. comparaciones | Bin. comparaciones | Sec. tiempo (ms) | Bin. tiempo (ms) | Razón tiempo sec/bin |
 | --- | --- | --- | --- | --- | --- |
-| exitosa-primera | 1.0 | 18.0 | 0.000510 | 0.009420 | 0.1x |
-| exitosa-mitad | 250001.0 | 18.0 | 95.448419 | 0.012422 | 7684.0x |
-| exitosa-ultima | 500000.0 | 19.0 | 223.907418 | 0.010797 | 20738.4x |
-| exitosa-aleatorias | 262251.4 | 17.9 | 114.677917 | 0.015011 | 7639.5x |
-| fallida | 500000.0 | 18.7 | 219.841871 | 0.009329 | 23565.1x |
+| exitosa-primera | 1.0 | 18.0 | 0.000380 | 0.011826 | 0.0x |
+| exitosa-mitad | 250001.0 | 18.0 | 84.299800 | 0.020733 | 4066.0x |
+| exitosa-ultima | 500000.0 | 19.0 | 242.500807 | 0.018586 | 13047.5x |
+| exitosa-aleatorias | 262251.4 | 17.9 | 148.123572 | 0.017866 | 8290.8x |
+| fallida | 500000.0 | 18.7 | 213.334203 | 0.010709 | 19921.2x |
 
