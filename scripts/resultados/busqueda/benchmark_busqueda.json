@@ -5,28 +5,28 @@
     "semilla": 20261118,
     "mediciones": 30,
     "calentamiento": 5,
-    "fecha": "2026-11-20T04:25:14.297Z"
+    "fecha": "2026-11-28T22:32:10.849Z"
   },
   "tamanos": [
     {
       "n": 1000,
       "archivo": {
-        "bytes": 236409,
+        "bytes": 268507,
         "lecturaMs": {
-          "media": 0.28810013333333445,
-          "mediana": 0.2695380000000007,
-          "desviacion": 0.049866884454055516,
-          "min": 0.24018600000000134,
-          "max": 0.40651100000000895
+          "media": 1.5615576666666706,
+          "mediana": 1.4778689999999983,
+          "desviacion": 0.20017226042833217,
+          "min": 1.4026169999999922,
+          "max": 2.1232420000000047
         },
         "parseoMs": {
-          "media": 0.7400626333333326,
-          "mediana": 0.7117074999999957,
-          "desviacion": 0.09813936394616435,
-          "min": 0.6364269999999976,
-          "max": 0.9839819999999975
+          "media": 3.2804878999999962,
+          "mediana": 3.1456534999999946,
+          "desviacion": 0.500379831504534,
+          "min": 2.781718999999981,
+          "max": 4.315744999999993
         },
-        "totalMedioMs": 1.028162766666667
+        "totalMedioMs": 4.842045566666667
       },
       "busqueda": {
         "secuencial": {
@@ -34,32 +34,32 @@
           "porCategoria": {
             "exitosa-primera": {
               "claves": 1,
-              "tiempoMedioMs": 0.00015677033333335544,
-              "desviacionMediaMs": 0.0000325705739294101,
+              "tiempoMedioMs": 0.0005830679999999499,
+              "desviacionMediaMs": 0.00009514630945418474,
               "comparacionesMedias": 1
             },
             "exitosa-mitad": {
               "claves": 1,
-              "tiempoMedioMs": 0.06337241266666667,
-              "desviacionMediaMs": 0.0003977905370741798,
+              "tiempoMedioMs": 0.1102357236666667,
+              "desviacionMediaMs": 0.009085567769150739,
               "comparacionesMedias": 501
             },
             "exitosa-ultima": {
               "claves": 1,
-              "tiempoMedioMs": 0.11201370899999999,
-              "desviacionMediaMs": 0.0015631051807757964,
+              "tiempoMedioMs": 0.3286727523333334,
+              "desviacionMediaMs": 0.024258818981377477,
               "comparacionesMedias": 1000
             },
             "exitosa-aleatorias": {
               "claves": 20,
-              "tiempoMedioMs": 0.06756664944999984,
-              "desviacionMediaMs": 0.0009288873232129763,
+              "tiempoMedioMs": 0.22043292818333357,
+              "desviacionMediaMs": 0.018031947549442297,
               "comparacionesMedias": 582.9
             },
             "fallida": {
               "claves": 3,
-              "tiempoMedioMs": 0.07784192555555526,
-              "desviacionMediaMs": 0.004543460073654733,
+              "tiempoMedioMs": 0.23261098977777916,
+              "desviacionMediaMs": 0.0019865157862840473,
               "comparacionesMedias": 1000
             }
           }
@@ -69,32 +69,32 @@
           "porCategoria": {
             "exitosa-primera": {
               "claves": 1,
-              "tiempoMedioMs": 0.0010615988133333483,
-              "desviacionMediaMs": 0.00000815789195116221,
+              "tiempoMedioMs": 0.004191463333333328,
+              "desviacionMediaMs": 0.00014033671399354557,
               "comparacionesMedias": 9
             },
             "exitosa-mitad": {
               "claves": 1,
-              "tiempoMedioMs": 0.0018129237333333124,
-              "desviacionMediaMs": 0.00013784687109622047,
+              "tiempoMedioMs": 0.006188719039999972,
+              "desviacionMediaMs": 0.0002526809764010098,
               "comparacionesMedias": 9
             },
             "exitosa-ultima": {
               "claves": 1,
-              "tiempoMedioMs": 0.0019049268400000193,
-              "desviacionMediaMs": 0.00009731247624900896,
+              "tiempoMedioMs": 0.006457938853333351,
+              "desviacionMediaMs": 0.0001366835389602905,
               "comparacionesMedias": 10
             },
             "exitosa-aleatorias": {
               "claves": 20,
-              "tiempoMedioMs": 0.0018481309483333389,
-              "desviacionMediaMs": 0.00005365098117329531,
+              "tiempoMedioMs": 0.0045055592873333335,
+              "desviacionMediaMs": 0.00009077299110553857,
               "comparacionesMedias": 9.45
             },
             "fallida": {
               "claves": 3,
-              "tiempoMedioMs": 0.0010266162555555437,
-              "desviacionMediaMs": 0.00004457692647607275,
+              "tiempoMedioMs": 0.00376143459777773,
+              "desviacionMediaMs": 0.00005728390544578634,
               "comparacionesMedias": 9.666666666666666
             }
           }
@@ -104,22 +104,22 @@
     {
       "n": 50000,
       "archivo": {
-        "bytes": 11822774,
+        "bytes": 13447615,
         "lecturaMs": {
-          "media": 13.158676299999874,
-          "mediana": 12.43003250000038,
-          "desviacion": 2.3208693288596822,
-          "min": 11.424331000000166,
-          "max": 23.959068000000116
+          "media": 70.60397763333386,
+          "mediana": 70.3055400000012,
+          "desviacion": 1.1392494330749279,
+          "min": 69.12018800000078,
+          "max": 74.22571400000015
         },
         "parseoMs": {
-          "media": 37.57461503333331,
-          "mediana": 37.24698950000038,
-          "desviacion": 5.425563846574832,
-          "min": 31.8403500000004,
-          "max": 54.92505899999924
+          "media": 156.44353386666626,
+          "mediana": 158.01766999999745,
+          "desviacion": 20.18672833726748,
+          "min": 138.71742700000323,
+          "max": 239.33955799999967
         },
-        "totalMedioMs": 50.733291333333185
+        "totalMedioMs": 227.0475115000001
       },
       "busqueda": {
         "secuencial": {
@@ -127,32 +127,32 @@
           "porCategoria": {
             "exitosa-primera": {
               "claves": 1,
-              "tiempoMedioMs": 0.00010330666669081738,
-              "desviacionMediaMs": 0.000007501307139222044,
+              "tiempoMedioMs": 0.00040905333318126707,
+              "desviacionMediaMs": 0.000002918163688494776,
               "comparacionesMedias": 1
             },
             "exitosa-mitad": {
               "claves": 1,
-              "tiempoMedioMs": 3.453286073333329,
-              "desviacionMediaMs": 0.23963378573903893,
+              "tiempoMedioMs": 7.992993353333149,
+              "desviacionMediaMs": 2.431590040462146,
               "comparacionesMedias": 25001
             },
             "exitosa-ultima": {
               "claves": 1,
-              "tiempoMedioMs": 5.606172659999889,
-              "desviacionMediaMs": 0.22556480571701046,
+              "tiempoMedioMs": 19.84802893999973,
+              "desviacionMediaMs": 1.9488605713863196,
               "comparacionesMedias": 50000
             },
             "exitosa-aleatorias": {
               "claves": 20,
-              "tiempoMedioMs": 3.740548505666653,
-              "desviacionMediaMs": 0.17779818072486758,
+              "tiempoMedioMs": 11.143988822999983,
+              "desviacionMediaMs": 0.7759440872617882,
               "comparacionesMedias": 29572.4
             },
             "fallida": {
               "claves": 3,
-              "tiempoMedioMs": 4.034864953333308,
-              "desviacionMediaMs": 0.2830928613562195,
+              "tiempoMedioMs": 15.12907681555568,
+              "desviacionMediaMs": 0.5897972939935635,
               "comparacionesMedias": 50000
             }
           }
@@ -162,32 +162,32 @@
           "porCategoria": {
             "exitosa-primera": {
               "claves": 1,
-              "tiempoMedioMs": 0.0019818894266667485,
-              "desviacionMediaMs": 0.00017612584957894405,
+              "tiempoMedioMs": 0.005410471953333278,
+              "desviacionMediaMs": 0.00042985596091853055,
               "comparacionesMedias": 15
             },
             "exitosa-mitad": {
               "claves": 1,
-              "tiempoMedioMs": 0.003208733126666435,
-              "desviacionMediaMs": 0.00009434687524611806,
+              "tiempoMedioMs": 0.008237825753333457,
+              "desviacionMediaMs": 0.0012083626099271768,
               "comparacionesMedias": 15
             },
             "exitosa-ultima": {
               "claves": 1,
-              "tiempoMedioMs": 0.0035335755999999436,
-              "desviacionMediaMs": 0.00015951932897111367,
+              "tiempoMedioMs": 0.013148559186666386,
+              "desviacionMediaMs": 0.00010666955823103704,
               "comparacionesMedias": 16
             },
             "exitosa-aleatorias": {
               "claves": 20,
-              "tiempoMedioMs": 0.0031061252556666757,
-              "desviacionMediaMs": 0.0001135885727328202,
+              "tiempoMedioMs": 0.011228487461000016,
+              "desviacionMediaMs": 0.0006680259777110496,
               "comparacionesMedias": 14.6
             },
             "fallida": {
               "claves": 3,
-              "tiempoMedioMs": 0.0017407739777777328,
-              "desviacionMediaMs": 0.00006010603196284603,
+              "tiempoMedioMs": 0.006496102244444579,
+              "desviacionMediaMs": 0.0008357622680324872,
               "comparacionesMedias": 15.666666666666666
             }
           }
@@ -197,22 +197,22 @@
     {
       "n": 500000,
       "archivo": {
-        "bytes": 118227346,
+        "bytes": 134477074,
         "lecturaMs": {
-          "media": 132.74954963333366,
-          "mediana": 128.49712999999974,
-          "desviacion": 13.962968154542564,
-          "min": 114.29292599999462,
-          "max": 160.87157000000298
+          "media": 711.4443336666668,
+          "mediana": 597.1938015000051,
+          "desviacion": 143.34468999685262,
+          "min": 580.8808339999814,
+          "max": 911.8436079999956
         },
         "parseoMs": {
-          "media": 445.3145871333315,
-          "mediana": 434.69069749999835,
-          "desviacion": 41.58217340352077,
-          "min": 394.91408899999806,
-          "max": 555.1969739999986
+          "media": 1642.5661400333308,
+          "mediana": 1528.2293289999943,
+          "desviacion": 356.3981423306197,
+          "min": 1266.3276630000037,
+          "max": 2343.892775000015
         },
-        "totalMedioMs": 578.0641367666651
+        "totalMedioMs": 2354.0104736999974
       },
       "busqueda": {
         "secuencial": {
@@ -220,32 +220,32 @@
           "porCategoria": {
             "exitosa-primera": {
               "claves": 1,
-              "tiempoMedioMs": 0.00011100000022755315,
-              "desviacionMediaMs": 0.0000015312828499977593,
+              "tiempoMedioMs": 0.0005096333363326267,
+              "desviacionMediaMs": 0.00000775701349045932,
               "comparacionesMedias": 1
             },
             "exitosa-mitad": {
               "claves": 1,
-              "tiempoMedioMs": 32.19775433333368,
-              "desviacionMediaMs": 0.6293964645872506,
+              "tiempoMedioMs": 95.4484194333345,
+              "desviacionMediaMs": 2.801541475618004,
               "comparacionesMedias": 250001
             },
             "exitosa-ultima": {
               "claves": 1,
-              "tiempoMedioMs": 59.299202466666365,
-              "desviacionMediaMs": 1.0010424157253521,
+              "tiempoMedioMs": 223.907417633334,
+              "desviacionMediaMs": 21.31935000903257,
               "comparacionesMedias": 500000
             },
             "exitosa-aleatorias": {
               "claves": 20,
-              "tiempoMedioMs": 33.493333094999905,
-              "desviacionMediaMs": 0.9689136808838865,
+              "tiempoMedioMs": 114.67791708333156,
+              "desviacionMediaMs": 2.362559137843408,
               "comparacionesMedias": 262251.4
             },
             "fallida": {
               "claves": 3,
-              "tiempoMedioMs": 40.19815070000106,
-              "desviacionMediaMs": 1.2617158418653711,
+              "tiempoMedioMs": 219.84187143333452,
+              "desviacionMediaMs": 8.414468541769258,
               "comparacionesMedias": 500000
             }
           }
@@ -255,32 +255,32 @@
           "porCategoria": {
             "exitosa-primera": {
               "claves": 1,
-              "tiempoMedioMs": 0.0021954971933333825,
-              "desviacionMediaMs": 0.000018047227760582602,
+              "tiempoMedioMs": 0.009420232386665884,
+              "desviacionMediaMs": 0.0004353343667736082,
               "comparacionesMedias": 18
             },
             "exitosa-mitad": {
               "claves": 1,
-              "tiempoMedioMs": 0.003921230100000005,
-              "desviacionMediaMs": 0.00013069065664794187,
+              "tiempoMedioMs": 0.012421662080000777,
+              "desviacionMediaMs": 0.0017186687298503622,
               "comparacionesMedias": 18
             },
             "exitosa-ultima": {
               "claves": 1,
-              "tiempoMedioMs": 0.004009193373333159,
-              "desviacionMediaMs": 0.000041127070228563377,
+              "tiempoMedioMs": 0.010796771173333207,
+              "desviacionMediaMs": 0.0011512842414782118,
               "comparacionesMedias": 19
             },
             "exitosa-aleatorias": {
               "claves": 20,
-              "tiempoMedioMs": 0.003909545230666806,
-              "desviacionMediaMs": 0.00009092925308864876,
+              "tiempoMedioMs": 0.015011238826666865,
+              "desviacionMediaMs": 0.0016415304976850678,
               "comparacionesMedias": 17.85
             },
             "fallida": {
               "claves": 3,
-              "tiempoMedioMs": 0.0020396716355552454,
-              "desviacionMediaMs": 0.00004541908148314,
+              "tiempoMedioMs": 0.009329112677778533,
+              "desviacionMediaMs": 0.0008875236923728187,
               "comparacionesMedias": 18.666666666666668
             }
           }
