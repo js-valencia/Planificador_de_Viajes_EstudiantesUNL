@@ -1,4 +1,4 @@
-/**+
+{
   const gradoEntrada = new Array(n).fill(0);
   const adyacentes = Array.from({ length: n }, () => []);
 
