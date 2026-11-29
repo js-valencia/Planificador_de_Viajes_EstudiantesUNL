@@ -1,10 +1,4 @@
-/**
- * Orden topológico por el algoritmo de Kahn. Complejidad: O(V + E)
- * Si no se pueden ordenar todos los nodos, el grafo tiene un ciclo (RNF-04).
- * @returns {{ orden: number[], esAciclico: boolean }}
- */
-function ordenTopologico(grafo) {
-  const n = grafo.nodos.length;
+/**+
   const gradoEntrada = new Array(n).fill(0);
   const adyacentes = Array.from({ length: n }, () => []);
 
